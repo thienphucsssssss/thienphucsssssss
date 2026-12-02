@@ -9,9 +9,6 @@
 
 <h3 align="center">Software Developer</h3>
 
-<p align="center">
-  TypeScript · Node.js · Java · C#
-</p>
 
 <p align="center">
   Build. Learn. Improve.
