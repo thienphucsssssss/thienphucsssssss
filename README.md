@@ -75,7 +75,7 @@ Always learning, building, and improving along the way.
 
 <p align="center">
   <a href="https://github.com/thienphucsssssss">
-    <img src="https://streak-stats.demolab.com/?user=thienphucsssssss&amp;hide_border=true&amp;background=0D1117&amp;ring=58A6FF&amp;fire=58A6FF&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;currStreakLabel=58A6FF&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub contribution streak for thienphucsssssss" />
+    <img src="https://streak-stats.demolab.com/?user=thienphucsssssss&amp;hide_border=true&amp;background=0D1117&amp;ring=FF6B35&amp;fire=FF6B35&amp;currStreakNum=C9D1D9&amp;sideNums=C9D1D9&amp;currStreakLabel=FF6B35&amp;sideLabels=C9D1D9&amp;dates=8B949E" alt="GitHub contribution streak for thienphucsssssss" />
   </a>
 </p>
 
